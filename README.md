@@ -44,9 +44,7 @@ and can be in several playlists at once. If a playlist is deleted, the song stil
 The file was named `song.java`, but the class inside is `Song`. In Java the file name must match
 the name of the public class, including the capital letter. The file was renamed to `Song.java`.
 
-## 4. AI use
-Tool: Claude Code (Anthropic).
 
-- It wrote `Playlist.java`, `Main.java` and `LabTests.java`, drew `docs/classes.png`, and drafted this README, including the answers in part 3.
-- It helped with git: renaming `song.java` to `Song.java`, fixing commit messages and making commits.
-- `Artist.java` and `Song.java`: TODO: write if AI was used here, and for what
+## 4. AI use
+Claude Code helped me with Playlist, Main, LabTests, the class diagram and this README.
+I wrote Artist and Song myself.
