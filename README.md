@@ -19,7 +19,9 @@ java -cp out LabTests
 
 Output of Main:
 
-![Main output](docs/screenshots/main.png)
+![Main output 1](docs/screenshots/main1.png)
+
+![Main output 2](docs/screenshots/main2.png)
 
 All tests pass:
 
