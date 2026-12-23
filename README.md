@@ -30,19 +30,23 @@ All tests pass:
 ## 3. Questions
 **Why may `getArtist()` return the object itself, while `getSongs()` must return a new array?**
 
-TODO: write in your own words
+An artist never changes: all its fields are final and there are no setters, so nobody can break it from outside.
+An array can be changed. If `getSongs()` returned the real array, anyone could write `x[0] = null` and break the playlist
+without using `add` or `remove`. With a copy, only the copy changes.
 
 **Why is the link between Playlist and Song an aggregation?**
 
-TODO: write in your own words
+The playlist does not own its songs, it only keeps references to them. A song is created separately
+and can be in several playlists at once. If a playlist is deleted, the song still exists.
 
 **One bug I met and how I fixed it:**
 
-TODO: write in your own words
+The file was named `song.java`, but the class inside is `Song`. In Java the file name must match
+the name of the public class, including the capital letter. The file was renamed to `Song.java`.
 
 ## 4. AI use
 Tool: Claude Code (Anthropic).
 
-- It wrote `Playlist.java`, `Main.java` and `LabTests.java`, drew `docs/classes.png`, and drafted parts 1, 2 and 4 of this README.
+- It wrote `Playlist.java`, `Main.java` and `LabTests.java`, drew `docs/classes.png`, and drafted this README, including the answers in part 3.
 - It helped with git: renaming `song.java` to `Song.java`, fixing commit messages and making commits.
 - `Artist.java` and `Song.java`: TODO: write if AI was used here, and for what
